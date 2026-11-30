@@ -1,0 +1,50 @@
+{
+  "class": "C",
+  "status": "experimental",
+  "authority": "docs/book_of_life/DE-COE-2026-11-30.md",
+  "references": [
+    {
+      "from": "operations/coe/index.js",
+      "to": "node:crypto",
+      "resolution": "Node.js built-in"
+    },
+    {
+      "from": "operations/coe/index.js",
+      "to": "authorize",
+      "resolution": "required injected function; trusted authorization boundary"
+    },
+    {
+      "from": "operations/coe/index.js",
+      "to": "acquire",
+      "resolution": "required injected function; provider adapter boundary"
+    },
+    {
+      "from": "operations/coe/index.js",
+      "to": "now",
+      "resolution": "injected clock or Date.now"
+    },
+    {
+      "from": "operations/coe/test.js",
+      "to": "node:assert",
+      "resolution": "Node.js built-in"
+    },
+    {
+      "from": "operations/coe/test.js",
+      "to": "operations/coe/index.js",
+      "resolution": "local CommonJS import"
+    }
+  ],
+  "canonicalLaws": [
+    "I",
+    "II",
+    "III",
+    "V",
+    "X",
+    "XIV",
+    "XVI",
+    "XVII",
+    "XVIII",
+    "XIX",
+    "XX"
+  ]
+}
